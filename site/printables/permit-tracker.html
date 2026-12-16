@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Permit Tracker | Solo Cart Playbook</title>
+  <meta name="description" content="A local-first permit and local-rule tracker for solo food-truck and cart owners. Log each agency, question, answer, and recheck date with automatic status badges.">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body data-page="permit-tracker">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">SC</span>
+        <span>Solo Cart Playbook<small>by Asdale Dynamics, LLC</small></span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="../index.html">Kit home</a></li>
+          <li><a href="../chapters/01-start-here.html">Start here</a></li>
+          <li><a href="../index.html#printables">Printables</a></li>
+          <li><a href="permit-tracker.html" aria-current="page">Permit tracker</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="print-page">
+    <div class="print-bar">
+      <p><a href="../index.html#printables">&larr; All printables</a> &middot; Saved only in this browser on this device. Print a copy for your records.</p>
+      <div class="print-actions">
+        <button class="button small secondary" type="button" data-add-row>Add row</button>
+        <button class="button small" type="button" data-print>Print this page</button>
+        <button class="button small quiet" type="button" data-reset>Clear saved answers</button>
+      </div>
+    </div>
+
+    <section class="sheet">
+      <p class="sheet-kicker">Printable tracker &middot; Local-first</p>
+      <h1>Permit &amp; Local-Rule Tracker</h1>
+      <p class="sheet-intro">One row for every office, market, or rule you need to know about. Write down the question, the answer, who gave it, and the next date to check. When two sources disagree, add a second row rather than overwriting the first.</p>
+      <p class="sheet-note"><strong>How the status badge works:</strong> a recheck or renewal date in the past shows <strong>Overdue</strong>; a date within the next 30 days shows <strong>Due soon</strong>; a date more than 30 days away shows <strong>Okay</strong>; a blank date shows <strong>No date</strong>. Dates use your computer's calendar day. This tracker organizes your own notes; it is not legal advice and does not say which permits you need.</p>
+
+      <h2>Questions, answers, and recheck dates</h2>
+      <div class="table-wrap">
+        <table class="sheet-table tracker-table" id="permit-tracker">
+          <thead>
+            <tr>
+              <th scope="col">Topic</th>
+              <th scope="col">Agency &amp; contact</th>
+              <th scope="col">What I asked</th>
+              <th scope="col">What they said</th>
+              <th scope="col">Verified with</th>
+              <th scope="col">Date verified</th>
+              <th scope="col">Recheck / renewal</th>
+              <th scope="col">Notes</th>
+              <th scope="col">Status</th>
+              <th scope="col" aria-label="Remove row"></th>
+            </tr>
+          </thead>
+          <tbody id="tracker-body">
+            <tr>
+              <td colspan="10">Loading your saved rows&hellip; If this message stays, enable JavaScript to use the status badges. You can still print the blank table and fill it in by hand.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="progress-note" id="tracker-summary" aria-live="polite"></p>
+      <noscript>
+        <p class="sheet-note"><strong>JavaScript is off.</strong> The status badges and saved rows need JavaScript. You can print this page and write in the table by hand, or turn JavaScript on for this local file.</p>
+      </noscript>
+
+      <h2>Rows worth adding first</h2>
+      <ul>
+        <li><strong>Business registration</strong> &mdash; state business office or city clerk.</li>
+        <li><strong>Health permit and plan review</strong> &mdash; county or city health department.</li>
+        <li><strong>Fire and fuel</strong> &mdash; fire marshal or fire prevention office.</li>
+        <li><strong>Commissary or base kitchen</strong> &mdash; health department.</li>
+        <li><strong>Vehicle and cart</strong> &mdash; state motor vehicle agency.</li>
+        <li><strong>Location and vending</strong> &mdash; city or county licensing, property owner.</li>
+        <li><strong>Markets and events</strong> &mdash; market manager or event organizer.</li>
+        <li><strong>Tax and insurance</strong> &mdash; state revenue office, licensed insurance agent.</li>
+      </ul>
+
+      <h2>Monthly ten-minute review</h2>
+      <ol>
+        <li>Put the nearest recheck or renewal dates first. Fix anything marked Overdue or Due soon today.</li>
+        <li>Add any new rows from the past month: a new market, menu item, or piece of equipment.</li>
+        <li>Confirm every date still holds; add a new row if an answer changed.</li>
+        <li>Print this page or save a copy with your business records so you are not relying on one browser's memory.</li>
+      </ol>
+
+      <p class="footer-note">Solo Cart Playbook &middot; Permit &amp; Local-Rule Tracker. General organization help, not legal, tax, insurance, or food-safety advice. Only the office that regulates your setup can tell you which permits and rules apply. Copyright &copy; 2026 Asdale Dynamics, LLC.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="wrap">
+      <p><strong>Solo Cart Playbook</strong> is a free, local-first kit from Asdale Dynamics, LLC. General organizing help, not legal or food-safety advice.</p>
+      <ul class="footer-links">
+        <li><a href="../index.html">Kit home</a></li>
+        <li><a href="../chapters/02-permits-and-local-rules.html">Permits chapter</a></li>
+        <li><a href="../index.html#printables">All printables</a></li>
+      </ul>
+      <p class="small">Copyright &copy; 2026 Asdale Dynamics, LLC. MIT licensed.</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js" defer></script>
+  <script src="../assets/tracker-core.js" defer></script>
+  <script src="../assets/permit-tracker.js" defer></script>
+</body>
+</html>

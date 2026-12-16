@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weekly Social Planner | Solo Cart Playbook</title>
+  <meta name="description" content="A one-page weekly social planner for solo food-truck and cart owners: post drafts, photo and alt-text notes, and a simple response log.">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body data-page="social-planner">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">SC</span>
+        <span>Solo Cart Playbook<small>by Asdale Dynamics, LLC</small></span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="../index.html">Kit home</a></li>
+          <li><a href="../chapters/05-social-posts.html">Social chapter</a></li>
+          <li><a href="../index.html#printables">Printables</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="print-page">
+    <div class="print-bar">
+      <p><a href="../index.html#printables">&larr; All printables</a> &middot; Saved only in this browser. Three posts a week is plenty; the day-of location post is the one that matters most.</p>
+      <div class="print-actions">
+        <button class="button small" type="button" data-print>Print this page</button>
+        <button class="button small quiet" type="button" data-reset>Clear saved answers</button>
+      </div>
+    </div>
+
+    <section class="sheet">
+      <p class="sheet-kicker">Printable worksheet &middot; Weekly</p>
+      <h1>Weekly Social Planner</h1>
+      <p class="sheet-intro">Pick two channels, answer the three customer questions (where, when, what to order), and write the week's posts in one sitting. Fill every date, time, address, and menu item from your own facts, never from a chatbot's memory.</p>
+      <p class="sheet-note"><strong>Plain note:</strong> This is general marketing and writing help, not legal advice. Rules about advertising claims, required disclosures, and using customer photos vary. Leave out health or permit claims, and ask before posting photos of customers or their kids.</p>
+
+      <div class="field-row">
+        <label class="field">
+          <span>Week of</span>
+          <input type="text" name="week-of" placeholder="e.g. Week of April 13">
+        </label>
+        <label class="field">
+          <span>Service days &amp; hours</span>
+          <input type="text" name="service-hours" placeholder="e.g. Sat 9 to 1, Tue 11 to 2">
+        </label>
+        <label class="field">
+          <span>Two channels</span>
+          <input type="text" name="channels" placeholder="e.g. Instagram + weekly text">
+        </label>
+      </div>
+
+      <h2>The week's posts</h2>
+      <table class="sheet-table social-table">
+        <colgroup>
+          <col style="width: 15%">
+          <col style="width: 17%">
+          <col style="width: 32%">
+          <col style="width: 27%">
+          <col style="width: 9%">
+        </colgroup>
+        <thead>
+          <tr>
+            <th scope="col">Day / post</th>
+            <th scope="col">Facts to confirm</th>
+            <th scope="col">Draft caption</th>
+            <th scope="col">Photo &amp; alt-text note</th>
+            <th scope="col">Posted</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Mon or Tue</strong><br>Weekly plan</td>
+            <td>Location, day, hours, one line about the menu or a special.</td>
+            <td><textarea name="post-weekly" aria-label="Weekly plan caption" placeholder="This week at ..."></textarea></td>
+            <td><textarea name="photo-weekly" aria-label="Photo and alt text for weekly plan" placeholder="Cart in place, or food close-up. Describe what is visible."></textarea></td>
+            <td class="check-cell"><input type="checkbox" name="posted-weekly" aria-label="Weekly plan posted"></td>
+          </tr>
+          <tr>
+            <td><strong>Wed or Thu</strong><br>Behind the scenes</td>
+            <td>One true thing you are doing right now, batch or prep, and the next location and day.</td>
+            <td><textarea name="post-behind" aria-label="Behind the scenes caption" placeholder="Today's batch: ..."></textarea></td>
+            <td><textarea name="photo-behind" aria-label="Photo and alt text for behind the scenes" placeholder="Hands slicing, pot simmering, tortillas stacked. No faces without permission."></textarea></td>
+            <td class="check-cell"><input type="checkbox" name="posted-behind" aria-label="Behind the scenes posted"></td>
+          </tr>
+          <tr>
+            <td><strong>Fri or Sat morning</strong><br>Today's location</td>
+            <td>Who, what, date, hours, address or landmark, payment, weather plan.</td>
+            <td><textarea name="post-today" aria-label="Today's location caption" placeholder="Today, [date]: ... is at [place], [address or landmark], from [start] to [end] or until sold out."></textarea></td>
+            <td><textarea name="photo-today" aria-label="Photo and alt text for today's location" placeholder="Cart at the corner with the landmark visible. Describe what a person would see."></textarea></td>
+            <td class="check-cell"><input type="checkbox" name="posted-today" aria-label="Today's location post posted"></td>
+          </tr>
+          <tr>
+            <td><strong>Sunday</strong><br>Optional thank-you</td>
+            <td>What sold out or what you are grateful for, and the next day, hours, and place.</td>
+            <td><textarea name="post-thanks" aria-label="Thank-you caption" placeholder="Thank you, [place]! ..."></textarea></td>
+            <td><textarea name="photo-thanks" aria-label="Photo and alt text for thank-you post" placeholder="Optional. Reuse a good photo; do not post receipts or customer details."></textarea></td>
+            <td class="check-cell"><input type="checkbox" name="posted-thanks" aria-label="Thank-you post posted"></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Day-of post check</h2>
+      <div class="check-grid">
+        <label class="check-row"><input type="checkbox" name="check-who"><span>Cart name or "we" is clear.</span></label>
+        <label class="check-row"><input type="checkbox" name="check-what"><span>Date and hours are right.</span></label>
+        <label class="check-row"><input type="checkbox" name="check-where"><span>Street address or landmark is in the first two lines.</span></label>
+        <label class="check-row"><input type="checkbox" name="check-menu"><span>Menu items use my names and verified wording.</span></label>
+        <label class="check-row"><input type="checkbox" name="check-alt"><span>Alt text describes what is actually in the photo.</span></label>
+      </div>
+
+      <h2>Photo notes for the week</h2>
+      <textarea class="lined-area" name="photo-notes" rows="3" aria-label="Photo notes" placeholder="One food close-up, one cart-in-place photo, one work photo. Note what needs a fresh shot."></textarea>
+
+      <h2>What got responses</h2>
+      <textarea class="lined-area" name="responses" rows="3" aria-label="What got responses" placeholder="Which post brought people to the window? What did they mention? Do more of that."></textarea>
+
+      <p class="footer-note">Solo Cart Playbook &middot; Weekly Social Planner. General marketing and writing help only, not legal advice. Check advertising claims and photo permissions with the appropriate office or a qualified professional when unsure. Copyright &copy; 2026 Asdale Dynamics, LLC.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="wrap">
+      <p><strong>Solo Cart Playbook</strong> is a free, local-first kit from Asdale Dynamics, LLC. General organizing help, not legal or food-safety advice.</p>
+      <ul class="footer-links">
+        <li><a href="../index.html">Kit home</a></li>
+        <li><a href="../chapters/05-social-posts.html">Social chapter</a></li>
+        <li><a href="../index.html#printables">All printables</a></li>
+      </ul>
+      <p class="small">Copyright &copy; 2026 Asdale Dynamics, LLC. MIT licensed.</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js" defer></script>
+</body>
+</html>

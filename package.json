@@ -1,0 +1,16 @@
+{
+  "name": "solo-cart-playbook",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A calm, offline beginner manual and printable toolkit for solo food-truck and cart owners handling permits, menus, prep, and social posts with AI.",
+  "license": "MIT",
+  "author": "Asdale Dynamics, LLC",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/build.mjs && node --test",
+    "serve": "python3 -m http.server 8080 --directory site"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
